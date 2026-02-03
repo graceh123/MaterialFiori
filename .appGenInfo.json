@@ -1,0 +1,23 @@
+{
+  "generationParameters": {
+    "generationDate": "Tue Feb 03 2026 09:07:49 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "http://namaca166.corp.wrgrace.com:8000/sap/opu/odata/sap/ZFIORI_MAT_SRV",
+    "appName": "material",
+    "appTitle": "Material Details",
+    "appDescription": "Material details",
+    "appNamespace": "ns",
+    "ui5Theme": "sap_fiori_3",
+    "ui5Version": "1.84.50",
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.20.2",
+    "template": "Basic V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}

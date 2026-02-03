@@ -1,0 +1,31 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="ns.material.controller.matTab" displayBlock="true">
+    <Page id="page" title="{i18n>title}">
+    <content>
+        <Table noDataText="Drop column list items here and columns in the area above" id="table2" xmlns:cd="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1" cd:w5g.dt.context="/MaterialSet" items="{/MaterialSet}">
+            <items>
+                <ColumnListItem type="Active" id="item2">
+                    <cells>
+                        <Text text="{Matnr}" id="text6"/>
+                        <Text text="{ERNAM}" id="text7"/>
+                        <Text text="{ERSDA}" id="text8"/></cells>
+                </ColumnListItem>
+            </items>
+            <columns>
+                <Column id="column3">
+                    <header>
+                        <Label text="Material" id="label3"/>
+                    </header>
+                </Column>
+                <Column id="column4">
+                    <header>
+                        <Label text="Created By" id="label4"/>
+                    </header>
+                </Column>
+                <Column id="column5">
+                    <header>
+                        <Label id="label5" text="Created On"/>
+                    </header>
+                </Column></columns></Table>
+    </content>
+    </Page>
+</mvc:View>
