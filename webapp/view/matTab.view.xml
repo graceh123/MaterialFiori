@@ -1,9 +1,9 @@
 <mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="ns.material.controller.matTab" displayBlock="true">
     <Page id="page" title="{i18n>title}">
     <content>
-        <Table noDataText="Drop column list items here and columns in the area above" id="table2" xmlns:cd="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1" cd:w5g.dt.context="/MaterialSet" items="{/MaterialSet}">
+        <Table xmlns:cd="http://schemas.sap.com/sapui5/extension/sap.ui.core.CustomData/1" noDataText="Drop column list items here and columns in the area above" id="table2" cd:w5g.dt.context="/MaterialSet" items="{/MaterialSet}">
             <items>
-                <ColumnListItem type="Active" id="item2">
+                <ColumnListItem id="item2">
                     <cells>
                         <Text text="{Matnr}" id="text6"/>
                         <Text text="{ERNAM}" id="text7"/>
